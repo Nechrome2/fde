@@ -1,0 +1,17 @@
+# Учебные проекты — отдельные git-репозитории, трекер их не отслеживает
+projects/*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Окружение и редакторы
+.env
+.idea/
+.vscode/
+.DS_Store
